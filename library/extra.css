@@ -23,6 +23,20 @@
 .mw-tagline{background:#e6b0401a;border-radius:8px;padding:10px 14px;font-size:14px;margin:10px 0 14px}
 @media (max-width:900px){.lib-grid{grid-template-columns:1fr}.lib-wrap{padding:28px 20px 16px}}
 
+.mw-navsearch{margin:0}
+.mw-navsearch input{width:190px;padding:9px 14px 9px 34px;border-radius:100px;border:1px solid #d9d3c4;font:inherit;font-size:13.5px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2339465e' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5'/%3E%3C/svg%3E") no-repeat 11px center;color:#0c1a2d}
+.mw-navsearch input:focus{outline:2px solid #e6b04088;border-color:#e6b040}
+.hm-herogrid{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+.hm-finder{background:#fff;color:#0c1a2d;border-radius:18px;padding:26px 26px 24px;box-shadow:0 10px 30px #00000040}
+.hm-finder h3{margin:0 0 4px;font-size:22px;text-align:center}
+.hm-finder p{margin:0 0 18px;font-size:13.5px;color:#6a768a;text-align:center}
+.hm-finder .hm-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+.hm-finder select{width:100%;padding:14px 12px;border-radius:12px;border:1.5px solid #e1e3e8;font:inherit;font-size:14.5px;font-weight:500;background:#fff;color:#0c1a2d}
+.hm-finder select:focus{outline:2px solid #e6b04088;border-color:#e6b040}
+.hm-finder button{width:100%;border:0;cursor:pointer;background:#e6b040;color:#fff;font:inherit;font-weight:800;font-size:16px;padding:15px;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:12px}
+.hm-finder button:hover{background:#d9a331}
+.hm-finder button i{font-style:normal;width:30px;height:30px;border-radius:50%;background:#0c1a2d;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:14px}
+@media (max-width:900px){.hm-herogrid{grid-template-columns:1fr}.mw-navsearch input{width:130px}}
 .hm-hero-cta{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:22px}
 .hm-ghost{color:#e6b040;border:1px solid rgba(230,176,64,.55);padding:12px 24px;border-radius:8px;font-weight:700;text-decoration:none;font-size:15px}
 .hm-ghost:hover{background:#e6b04022}
