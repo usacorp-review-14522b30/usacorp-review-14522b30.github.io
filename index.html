@@ -15,7 +15,7 @@
 <button type="button" id="hm-go">Find my guide <i>&#8599;</i></button></div></div></div>
 <script>
 document.getElementById('hm-go').addEventListener('click',function(){var t=document.getElementById('hm-topic').value,st=document.getElementById('hm-state').value;
-var u=t||'/library/';if(t&&st){u+=(u.indexOf('?')<0?'?':'&')+'state='+encodeURIComponent(st);}location.href=u;});
+var SP={'New York':'new-york','New Jersey':'new-jersey','Wyoming':'wyoming','Texas':'texas','Florida':'florida','Delaware':'delaware'};var u=t||'/library/';if((t=='/library/llc-formation'||t=='/library/corporation-formation')&&SP[st]){u=t+'-'+SP[st];}else if(t&&st){u+=(u.indexOf('?')<0?'?':'&')+'state='+encodeURIComponent(st);}location.href=u;});
 </script>
 <div class="lib-wrap">
 <h2 class="hm-h" style="margin-top:0">Where do you want to start?</h2><p class="hm-p">Pick the path that fits. Every guide covers who needs it, what it costs, how long it takes and how it works.</p>
